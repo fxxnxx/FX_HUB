@@ -1,0 +1,30 @@
+.venv/
+build/
+App/
+Release/
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.tmp
+*.part
+*.log
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Локальные настройки, секреты, списки, кэш, резервные копии и логи.
+# В репозитории остаются только очищенные официальные компоненты для сборки.
+data/*
+!data/zapret/
+!data/zapret/**
+!data/tg-ws-proxy/
+!data/tg-ws-proxy/**
+data/zapret/_fxhub_run.bat
+data/zapret/lists/*-user.txt
+data/zapret/utils/check_updates.enabled
+data/zapret/utils/game_filter.enabled
+data/zapret/utils/youtube_ws.enabled

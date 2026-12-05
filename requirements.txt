@@ -1,0 +1,6 @@
+PySide6-Essentials>=6.11
+psutil>=7.0
+cryptography>=46
+certifi
+httpx[http2]>=0.28
+pyinstaller>=6.20

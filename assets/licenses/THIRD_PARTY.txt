@@ -1,0 +1,59 @@
+FX HUB — сторонние компоненты
+=============================
+
+Исходный код FX HUB распространяется по лицензии MIT (FX_HUB.txt).
+FX HUB — оболочка для управления перечисленными ниже программами.
+Сами программы разработаны их авторами и распространяются по своим лицензиям.
+Полные тексты лицензий лежат в этой же папке.
+
+Скачиваются и запускаются программой
+------------------------------------
+zapret-discord-youtube — Flowseal, bol-van
+  https://github.com/Flowseal/zapret-discord-youtube
+  Лицензия MIT — zapret-discord-youtube.txt
+
+zapret (winws) — bol-van
+  https://github.com/bol-van/zapret
+  Лицензия MIT — zapret-bol-van.txt
+
+WinDivert — basil00
+  https://github.com/basil00/WinDivert
+  Лицензия LGPLv3 или GPLv2 на выбор — WinDivert.txt
+
+TG WS Proxy — Flowseal
+  https://github.com/Flowseal/tg-ws-proxy
+  Лицензия MIT — tg-ws-proxy.txt
+
+WarLink — Max Alekseyev (скачивается по кнопке в разделе «Игры»)
+  https://github.com/max-alekseyev/WarLink
+  Лицензия MIT — WarLink.txt
+
+Список GeoHideDNS — Internet-Helper (скачивается, только если включены «Сервисы через hosts»)
+  https://github.com/Internet-Helper/GeoHideDNS
+  Лицензия не указана. FX HUB не распространяет список, а скачивает его с GitHub авторов
+  и записывает в hosts только выбранные пользователем разделы.
+
+Входят в состав программы
+-------------------------
+Qt for Python (PySide6, Shiboken6) — The Qt Company
+  https://www.qt.io/qt-for-python
+  Лицензия LGPLv3. Полный текст — в файле WinDivert.txt (раздел
+  GNU LESSER GENERAL PUBLIC LICENSE Version 3). Библиотеки Qt лежат
+  отдельными файлами в папке _internal\PySide6 и могут быть заменены.
+  Исходный код: https://code.qt.io
+
+Python — Python Software Foundation
+  https://www.python.org — лицензия PSF License Version 2
+
+psutil — Giampaolo Rodola — лицензия BSD-3-Clause — psutil.txt
+cryptography — Python Cryptographic Authority — Apache 2.0 / BSD — cryptography.txt
+certifi — Kenneth Reitz — лицензия MPL-2.0 — certifi.txt
+
+Шрифт Inter — The Inter Project Authors — SIL Open Font License 1.1 — Inter-font.txt
+Иконки Feather — Cole Bemis — лицензия MIT — Feather-icons.txt
+Иконка Discord — Simple Icons (https://simpleicons.org) — CC0 1.0
+
+Сервисы
+-------
+Xbox DNS (https://xbox-dns.ru) — сторонний DNS-сервис. FX HUB только
+подставляет его адреса в настройки сети и не связан с его владельцами.

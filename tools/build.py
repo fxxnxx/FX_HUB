@@ -32,6 +32,7 @@ ZIP_NAME = f"FLEETHUB-{APP_VERSION}-win64.zip"
 # Та же сборка под постоянным именем: на неё ведёт кнопка «Скачать» в README
 # (github.com/<repo>/releases/latest/download/FLEETHUB-win64.zip всегда отдаёт последнюю версию)
 STABLE_ZIP_NAME = "FLEETHUB-win64.zip"
+LEGACY_ZIP_NAME = f"FX_HUB-{APP_VERSION}-win64.zip"
 LEGACY_STABLE_ZIP_NAME = "FX_HUB-win64.zip"   # постоянная ссылка из старых версий README
 
 # Лишнее для окна на виджетах: программный OpenGL, переводы Qt, ненужные форматы картинок
@@ -154,6 +155,7 @@ def make_release() -> Path:
                 z.write(f, f.relative_to(stage.parent))
 
     shutil.copy2(out, RELEASE / STABLE_ZIP_NAME)
+    shutil.copy2(out, RELEASE / LEGACY_ZIP_NAME)
     shutil.copy2(out, RELEASE / LEGACY_STABLE_ZIP_NAME)
     digest = hashlib.sha256(out.read_bytes()).hexdigest()
     manifest = {

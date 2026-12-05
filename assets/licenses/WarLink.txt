@@ -1,7 +1,7 @@
 WarLink — Max Alekseyev
 https://github.com/max-alekseyev/WarLink
 
-FX HUB не содержит WarLink: программа скачивает официальный WarLink.exe
+FLEETHUB не содержит WarLink: программа скачивает официальный WarLink.exe
 из релизов автора на GitHub и запускает его. Лицензии компонентов,
 которые входят в сам WarLink, приведены в его репозитории (файл LICENSE).
 

@@ -1,4 +1,4 @@
-"""Рисует значок FX_HUB и сохраняет assets/app.ico (несколько размеров внутри)."""
+"""Рисует значок FLEETHUB и сохраняет assets/app.ico (несколько размеров внутри)."""
 import struct
 import sys
 from pathlib import Path
@@ -9,7 +9,7 @@ sys.path.insert(0, str(ROOT))
 from PySide6.QtCore import QBuffer, QIODevice  # noqa: E402
 from PySide6.QtWidgets import QApplication  # noqa: E402
 
-from fx_hub.ui import icons, theme  # noqa: E402
+from fleethub.ui import icons, theme  # noqa: E402
 
 SIZES = [16, 20, 24, 32, 40, 48, 64, 128, 256]
 

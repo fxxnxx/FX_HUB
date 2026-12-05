@@ -1,11 +1,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
-    <img src="docs/logo-light.svg" width="96" alt="FX HUB">
+    <img src="docs/logo-light.svg" width="96" alt="FLEETHUB">
   </picture>
 </p>
 
-<h1 align="center">FX HUB</h1>
+<h1 align="center">FLEETHUB</h1>
 
 <p align="center">
   Обход блокировок, Telegram и нейросети без VPN.<br>
@@ -13,29 +13,29 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/fxxnxx/FX_HUB/releases/latest/download/FX_HUB-win64.zip">
+  <a href="https://github.com/fxxnxx/FLEETHUB/releases/latest/download/FLEETHUB-win64.zip">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="docs/download-dark.svg">
-      <img src="docs/download-light.svg" width="268" alt="Скачать FX HUB для Windows">
+      <img src="docs/download-light.svg" width="268" alt="Скачать FLEETHUB для Windows">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/fxxnxx/FX_HUB/releases">Все версии и что в них нового</a>
+  <a href="https://github.com/fxxnxx/FLEETHUB/releases">Все версии и что в них нового</a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="docs/screenshot.png" width="860" alt="Главное окно FX HUB">
+  <img src="docs/screenshot.png" width="860" alt="Главное окно FLEETHUB">
 </p>
 
 ## Как начать
 
-1. Нажмите «Скачать для Windows» выше. Скачается архив `FX_HUB-win64.zip`.
-2. Распакуйте его в короткую папку без русских букв, например `C:\FX_HUB`.
-3. Откройте `FX_HUB.exe` и разрешите запуск от имени администратора. Без этого обход и DNS не заработают.
+1. Нажмите «Скачать для Windows» выше. Скачается архив `FLEETHUB-win64.zip`.
+2. Распакуйте его в короткую папку без русских букв, например `C:\FLEETHUB`.
+3. Откройте `FLEETHUB.exe` и разрешите запуск от имени администратора. Без этого обход и DNS не заработают.
 4. Нажмите большую кнопку включения на главной.
 
 Скачивать новые версии вручную не нужно. Программа сама сообщит об обновлении и поставит его по кнопке, настройки сохранятся.
@@ -56,7 +56,7 @@
 
 ## Если что-то не работает
 
-- Антивирус удалил файлы. Обход работает через драйвер WinDivert, и на него иногда реагируют антивирусы. Добавьте папку FX HUB в исключения и нажмите «Восстановить» в программе.
+- Антивирус удалил файлы. Обход работает через драйвер WinDivert, и на него иногда реагируют антивирусы. Добавьте папку FLEETHUB в исключения и нажмите «Восстановить» в программе.
 - Перестали открываться сайты. Откройте «Стратегии» и нажмите «Проверить все».
 - Нейросеть пишет, что недоступна в вашей стране. Откройте раздел DNS и выберите профиль с пометкой «Нейросети открывает» или включите «Сервисы через hosts».
 - Включена другая программа обхода. Одновременно может работать только одна, закройте лишнюю.
@@ -65,7 +65,7 @@
 
 Проект открыт под [лицензией MIT](LICENSE). В репозитории находятся исходный код, ресурсы, сценарии сборки и очищенные сторонние компоненты: локальные настройки, секреты и логи не публикуются.
 
-[Инструкция по запуску и сборке из исходников](docs/development.md). Исходники каждой версии доступны на странице её релиза, включая архив `FX_HUB-2.0.0-source.zip`.
+[Инструкция по запуску и сборке из исходников](docs/development.md). Исходники каждой версии доступны на странице её релиза, включая архив `FLEETHUB-2.0.0-source.zip`.
 
 ## Связь
 
@@ -73,7 +73,7 @@
 
 ## Спасибо авторам
 
-FX HUB управляет программами, которые сделали другие люди:
+FLEETHUB управляет программами, которые сделали другие люди:
 
 - [zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) от Flowseal и [zapret](https://github.com/bol-van/zapret) от bol-van, лицензия MIT
 - [WinDivert](https://github.com/basil00/WinDivert) от basil00, LGPLv3

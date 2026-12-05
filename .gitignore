@@ -23,6 +23,7 @@ data/*
 !data/zapret/**
 !data/tg-ws-proxy/
 !data/tg-ws-proxy/**
+data/zapret/_fleethub_run.bat
 data/zapret/_fxhub_run.bat
 data/zapret/lists/*-user.txt
 data/zapret/utils/check_updates.enabled
